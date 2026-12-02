@@ -65,7 +65,7 @@ h1 span,.footer-name span{color:var(--blue)}
 .caption-note{margin-left:auto;font-style:italic;letter-spacing:0}
 .research,.publications{border-top:1px solid var(--rule)}
 .education{border-top:1px solid var(--rule);padding:32px 0}
-.education-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:22px 0 0;padding:0;list-style:none}
+.education-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin:22px 0 0;padding:0;list-style:none}
 .education-list li{padding-left:15px;border-left:2px solid #b7c6e9}
 .education-list h3{font:600 clamp(16px,1.45vw,20px)/1.4 var(--sans);margin:4px 0}
 .education-degree{color:var(--blue);font:600 14px/1.5 var(--sans)}
@@ -175,7 +175,7 @@ html[lang="zh-CN"] h2,html[lang="zh-CN"] .area h3{font-family:"STIX Two Text","S
       <a class="wordmark" href="#overview" aria-label="L. Han — home"><span class="monogram" aria-hidden="true">lh</span><span>L. Han</span></a>
       <nav aria-label="Primary" class="navigation">
         <a href="#overview" data-zh="概览" aria-current="location">Overview</a>
-        <a href="#education" data-zh="教育经历">Education</a>
+        <a href="#education" data-zh="学术经历">Background</a>
         <a href="#research" data-zh="研究方向">Research</a>
         <a href="#publications" data-zh="论文">Publications</a>
         <a href="#honors" data-zh="荣誉">Honors</a>
@@ -190,7 +190,7 @@ html[lang="zh-CN"] h2,html[lang="zh-CN"] .area h3{font-family:"STIX Two Text","S
       <div class="hero-text">
         <p class="eyebrow role"><span aria-hidden="true"></span><span data-zh="机器人学与具身智能">Robotics &amp; embodied intelligence</span></p>
         <h1 id="name">Lijun Han<span>.</span></h1>
-        <p class="bio" data-zh="我的研究涉及人形机器人运动控制、三维视觉、灵巧操作与人体运动建模。目前，我在探索如何让人形机器人在行走中协调身体与双手，完成操作任务。">My research spans humanoid locomotion, 3D vision, dexterous manipulation, and human movement modeling. I am currently exploring how humanoids can coordinate their bodies and hands to manipulate objects while walking.</p>
+        <p class="bio" data-zh="我的研究涉及人形机器人运动控制、灵巧操作、人体运动建模和三维视觉。目前，我在探索如何让人形机器人在行走中协调身体与双手，完成操作任务。">My research spans humanoid locomotion, dexterous manipulation, human movement modeling, and 3D vision. I am currently exploring how humanoids can coordinate their bodies and hands to manipulate objects while walking.</p>
         <div class="profile-links">
           <a class="primary-link" href="https://scholar.google.com/citations?user=mwId02MAAAAJ&amp;hl=en&amp;sortby=pubdate" target="_blank" rel="noopener noreferrer"><span>Google Scholar</span><span class="diagonal-arrow" aria-hidden="true">↗</span></a>
           <a class="secondary-link" href="https://openreview.net/profile?id=~Lijun_Han2" target="_blank" rel="noopener noreferrer"><span>OpenReview</span><span class="diagonal-arrow" aria-hidden="true">↗</span></a>
@@ -207,12 +207,17 @@ html[lang="zh-CN"] h2,html[lang="zh-CN"] .area h3{font-family:"STIX Two Text","S
       </figure>
     </section>
     <section id="education" class="education" aria-labelledby="education-title">
-      <div class="section-heading"><h2 id="education-title" data-zh="教育经历">Education</h2></div>
+      <div class="section-heading"><h2 id="education-title" data-zh="教育与访问经历">Education &amp; academic visits</h2></div>
       <ul class="education-list">
         <li>
           <p class="education-degree" data-zh="博士阶段学习 · 计算机应用技术">Doctoral studies in Computer Applications Technology</p>
           <h3 data-zh="中国科学院大学">University of Chinese Academy of Sciences</h3>
           <p class="education-unit" data-zh="人工智能学院 · 中国科学院自动化研究所">School of Artificial Intelligence · Institute of Automation, Chinese Academy of Sciences</p>
+        </li>
+        <li>
+          <p class="education-degree" data-zh="访问学者">Visiting Scholar</p>
+          <h3 data-zh="英国萨塞克斯大学">University of Sussex, UK</h3>
+          <p class="education-unit" data-zh="2024 年 8 月至 10 月">August–October 2024</p>
         </li>
         <li>
           <p class="education-degree" data-zh="工学学士 · 自动化">Bachelor of Engineering in Automation</p>
